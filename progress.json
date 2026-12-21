@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T11:50:19.575Z",
+  "generated_at": "2026-12-21T15:32:30.231Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-11-25T11:50:18.887Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:29": {
+      "kind": "problem",
+      "id": "29",
+      "title": "Random Shuffle of Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/29",
+      "path": "problems/0029-random-shuffle-of-dataset",
+      "first_solved_at": "2026-12-21T15:32:48.688Z",
+      "last_pushed_at": "2026-12-21T15:32:48.688Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
